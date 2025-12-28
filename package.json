@@ -1,0 +1,24 @@
+{
+  "name": "scout",
+  "version": "1.0.0",
+  "description": "- [Make](https://www.gnu.org/software/make/) - [Docker](https://docs.docker.com/engine/install/) - [Docker Compose](https://docs.docker.com/compose/install/)",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "tailwindcss -i ./assets/app.css -o ./public/build/app.css --minify",
+    "build:assets": "mkdir -p public/assets/img && cp -r assets/img/* public/assets/img/",
+    "build": "npm run build:css && npm run build:assets",
+    "watch": "tailwindcss -i ./assets/app.css -o ./public/build/app.css --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18"
+  },
+  "dependencies": {
+    "alpinejs": "^3.15.2"
+  }
+}

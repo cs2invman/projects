@@ -1,0 +1,6 @@
+/.git/
+/.idea/
+/config/secrets/prod/prod.decrypt.private.php
+/node_modules/
+/var/
+/vendor/
